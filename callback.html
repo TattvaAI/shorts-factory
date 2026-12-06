@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connected – Shorts Factory</title><link rel="stylesheet" href="style.css"></head><body>
+<h1 id="h">Connecting…</h1><p id="m"></p>
+<script>
+const p=new URLSearchParams(location.search);
+document.getElementById('h').textContent=p.get('code')?'Account connected':'Connection failed';
+document.getElementById('m').textContent=p.get('code')?'You can close this tab. Shorts Factory will finish the setup.':(p.get('error_description')||p.get('error')||'No authorisation code was returned.');
+</script></body></html>
